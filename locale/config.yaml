@@ -39,6 +39,7 @@ locales:
     - id  # Indonesian
     - it_IT  # Italian (Italy)
     - ja_JP  # Japanese (Japan)
+    - ka  # Georgian (Georgia)
     - kk_KZ  # Kazakh (Kazakhstan)
     - km_KH  # Khmer (Cambodia)
     - kn  # Kannada
